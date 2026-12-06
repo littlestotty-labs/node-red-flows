@@ -95,7 +95,8 @@
         "28fbf63e39484dbe"
       ],
       [
-        "57ed2ec9a01e4562"
+        "57ed2ec9a01e4562",
+        "9a1c4f0b2d3e5a76"
       ],
       [
         "9c2f2992b2f0408a"
@@ -154,7 +155,8 @@
         "8523a3fffef14b3e",
         "56a86a7d77b14169",
         "e3e142bb658d4ec4",
-        "f69ab63126914da5"
+        "f69ab63126914da5",
+        "9a1c4f0b2d3e5a74"
       ],
       [
         "4ae54a2381464b82",
@@ -163,7 +165,8 @@
         "8523a3fffef14b3e",
         "56a86a7d77b14169",
         "a7504b22013d4866",
-        "d2231822c9d0408f"
+        "d2231822c9d0408f",
+        "9a1c4f0b2d3e5a74"
       ],
       [
         "4ae54a2381464b82",
@@ -172,7 +175,8 @@
         "698b9843f0764b32",
         "56a86a7d77b14169",
         "32f673f60b8e443a",
-        "9b3de74389814295"
+        "9b3de74389814295",
+        "9a1c4f0b2d3e5a74"
       ],
       [
         "4ae54a2381464b82",
@@ -1573,211 +1577,6 @@
     ]
   },
   {
-    "id": "c15fa20251ce44ea",
-    "type": "eztimer",
-    "z": "34c4d0d41a834ca6",
-    "name": "goldenHour -> xmas on (SUSPENDED until Dec)",
-    "debug": false,
-    "autoname": "goldenHour",
-    "tag": "eztimer",
-    "topic": "",
-    "suspended": true,
-    "sendEventsOnSuspend": false,
-    "latLongSource": "haZone",
-    "latLongHaZone": "zone.home",
-    "lat": "-33.796386",
-    "lon": "151.112123",
-    "timerType": "2",
-    "startupMessage": false,
-    "ontype": "1",
-    "ontimesun": "goldenHour",
-    "ontimetod": "00:00:00",
-    "onpropertytype": "msg",
-    "onproperty": "payload",
-    "onvaluetype": "str",
-    "onvalue": "on",
-    "onoffset": "-60",
-    "onrandomoffset": 0,
-    "onsuppressrepeats": false,
-    "offtype": "3",
-    "offtimesun": "dusk",
-    "offtimetod": "dusk",
-    "offduration": "00:01:00",
-    "offpropertytype": "msg",
-    "offproperty": "payload",
-    "offvaluetype": "num",
-    "offvalue": 0,
-    "offoffset": 0,
-    "offrandomoffset": 0,
-    "offsuppressrepeats": false,
-    "resend": false,
-    "resendInterval": "0s",
-    "mon": true,
-    "tue": true,
-    "wed": true,
-    "thu": true,
-    "fri": true,
-    "sat": true,
-    "sun": true,
-    "x": 390,
-    "y": 1800,
-    "wires": [
-      [
-        "fc5fced1ce8e4d6a"
-      ]
-    ]
-  },
-  {
-    "id": "fc5fced1ce8e4d6a",
-    "type": "api-call-service",
-    "z": "34c4d0d41a834ca6",
-    "name": "Turn on xmas Boolean",
-    "server": "178754b9.fedf4b",
-    "version": 7,
-    "debugenabled": false,
-    "action": "input_boolean.turn_on",
-    "floorId": [],
-    "areaId": [],
-    "deviceId": [],
-    "entityId": [
-      "input_boolean.xmas_switch"
-    ],
-    "labelId": [],
-    "data": "",
-    "dataType": "json",
-    "mergeContext": "",
-    "mustacheAltTags": false,
-    "outputProperties": [],
-    "queue": "none",
-    "blockInputOverrides": false,
-    "domain": "input_boolean",
-    "service": "turn_on",
-    "x": 720,
-    "y": 1800,
-    "wires": [
-      []
-    ]
-  },
-  {
-    "id": "81d212b88b5d4f6a",
-    "type": "eztimer",
-    "z": "34c4d0d41a834ca6",
-    "name": "23:30 -> xmas off (SUSPENDED until Dec)",
-    "debug": false,
-    "autoname": "23:30:00",
-    "tag": "eztimer",
-    "topic": "",
-    "suspended": true,
-    "sendEventsOnSuspend": false,
-    "latLongSource": "haZone",
-    "latLongHaZone": "zone.home",
-    "lat": "-33.796386",
-    "lon": "151.112123",
-    "timerType": "2",
-    "startupMessage": false,
-    "ontype": "2",
-    "ontimesun": "dawn",
-    "ontimetod": "23:30:00",
-    "onpropertytype": "msg",
-    "onproperty": "payload",
-    "onvaluetype": "num",
-    "onvalue": 1,
-    "onoffset": 0,
-    "onrandomoffset": 0,
-    "onsuppressrepeats": false,
-    "offtype": "3",
-    "offtimesun": "dusk",
-    "offtimetod": "dusk",
-    "offduration": "00:01:00",
-    "offpropertytype": "msg",
-    "offproperty": "payload",
-    "offvaluetype": "num",
-    "offvalue": 0,
-    "offoffset": 0,
-    "offrandomoffset": 0,
-    "offsuppressrepeats": false,
-    "resend": false,
-    "resendInterval": "0s",
-    "mon": true,
-    "tue": true,
-    "wed": true,
-    "thu": true,
-    "fri": true,
-    "sat": true,
-    "sun": true,
-    "x": 370,
-    "y": 1860,
-    "wires": [
-      [
-        "64dbfba628044b2a"
-      ]
-    ]
-  },
-  {
-    "id": "64dbfba628044b2a",
-    "type": "api-call-service",
-    "z": "34c4d0d41a834ca6",
-    "name": "Xmas plugs off (timer)",
-    "server": "178754b9.fedf4b",
-    "version": 7,
-    "debugenabled": false,
-    "action": "switch.turn_off",
-    "floorId": [],
-    "areaId": [],
-    "deviceId": [],
-    "entityId": [
-      "switch.xmas"
-    ],
-    "labelId": [],
-    "data": "",
-    "dataType": "jsonata",
-    "mergeContext": "",
-    "mustacheAltTags": false,
-    "outputProperties": [],
-    "queue": "none",
-    "blockInputOverrides": false,
-    "domain": "switch",
-    "service": "turn_off",
-    "x": 700,
-    "y": 1860,
-    "wires": [
-      [
-        "898b4db92de445b6"
-      ]
-    ]
-  },
-  {
-    "id": "898b4db92de445b6",
-    "type": "api-call-service",
-    "z": "34c4d0d41a834ca6",
-    "name": "turn off xmas switch",
-    "server": "178754b9.fedf4b",
-    "version": 7,
-    "debugenabled": false,
-    "action": "input_boolean.turn_off",
-    "floorId": [],
-    "areaId": [],
-    "deviceId": [],
-    "entityId": [
-      "input_boolean.xmas_switch"
-    ],
-    "labelId": [],
-    "data": "",
-    "dataType": "jsonata",
-    "mergeContext": "",
-    "mustacheAltTags": false,
-    "outputProperties": [],
-    "queue": "none",
-    "blockInputOverrides": false,
-    "domain": "input_boolean",
-    "service": "turn_off",
-    "x": 910,
-    "y": 1860,
-    "wires": [
-      []
-    ]
-  },
-  {
     "id": "f69ab63126914da5",
     "type": "link out",
     "z": "34c4d0d41a834ca6",
@@ -1920,16 +1719,6 @@
     "info": "",
     "x": 360,
     "y": 1440,
-    "wires": []
-  },
-  {
-    "id": "57a2f04edf8c4396",
-    "type": "comment",
-    "z": "34c4d0d41a834ca6",
-    "name": "Xmas — standalone scene; timers SUSPENDED until December",
-    "info": "",
-    "x": 430,
-    "y": 1740,
     "wires": []
   },
   {
@@ -2234,6 +2023,137 @@
     "y": 1620,
     "wires": [
       []
+    ]
+  },
+  {
+    "id": "9a1c4f0b2d3e5a71",
+    "type": "comment",
+    "z": "34c4d0d41a834ca6",
+    "name": "Subwoofer follows AV scenes (switch.smart_switch_s3)",
+    "info": "",
+    "x": 1000,
+    "y": 560,
+    "wires": []
+  },
+  {
+    "id": "9a1c4f0b2d3e5a75",
+    "type": "api-call-service",
+    "z": "34c4d0d41a834ca6",
+    "name": "Subwoofer off",
+    "server": "178754b9.fedf4b",
+    "version": 7,
+    "debugenabled": false,
+    "action": "switch.turn_off",
+    "floorId": [],
+    "areaId": [],
+    "deviceId": [],
+    "entityId": [
+      "switch.smart_switch_s3"
+    ],
+    "labelId": [],
+    "data": "",
+    "dataType": "jsonata",
+    "mergeContext": "",
+    "mustacheAltTags": false,
+    "outputProperties": [],
+    "queue": "none",
+    "blockInputOverrides": false,
+    "domain": "switch",
+    "service": "turn_off",
+    "x": 1880,
+    "y": 1470,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "9a1c4f0b2d3e5a74",
+    "type": "api-call-service",
+    "z": "34c4d0d41a834ca6",
+    "name": "Subwoofer on",
+    "server": "178754b9.fedf4b",
+    "version": 7,
+    "debugenabled": false,
+    "action": "switch.turn_on",
+    "floorId": [],
+    "areaId": [],
+    "deviceId": [],
+    "entityId": [
+      "switch.smart_switch_s3"
+    ],
+    "labelId": [],
+    "data": "",
+    "dataType": "jsonata",
+    "mergeContext": "",
+    "mustacheAltTags": false,
+    "outputProperties": [],
+    "queue": "none",
+    "blockInputOverrides": false,
+    "domain": "switch",
+    "service": "turn_on",
+    "x": 1100,
+    "y": 620,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "9a1c4f0b2d3e5a76",
+    "type": "ha-get-entities",
+    "z": "34c4d0d41a834ca6",
+    "name": "AV scenes still on?",
+    "server": "178754b9.fedf4b",
+    "version": 1,
+    "rules": [
+      {
+        "condition": "state_object",
+        "property": "entity_id",
+        "logic": "includes",
+        "value": "input_boolean.movie_switch,input_boolean.wii_switch,input_boolean.reading_switch",
+        "valueType": "str"
+      },
+      {
+        "condition": "state_object",
+        "property": "state",
+        "logic": "is",
+        "value": "on",
+        "valueType": "str"
+      }
+    ],
+    "outputType": "array",
+    "outputEmptyResults": true,
+    "outputLocationType": "msg",
+    "outputLocation": "payload",
+    "outputResultsCount": 1,
+    "x": 1400,
+    "y": 1470,
+    "wires": [
+      [
+        "9a1c4f0b2d3e5a77"
+      ]
+    ]
+  },
+  {
+    "id": "9a1c4f0b2d3e5a77",
+    "type": "switch",
+    "z": "34c4d0d41a834ca6",
+    "name": "AV none on?",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "empty"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 1650,
+    "y": 1470,
+    "wires": [
+      [
+        "9a1c4f0b2d3e5a75"
+      ]
     ]
   }
 ]
